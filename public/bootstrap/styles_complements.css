@@ -6,3 +6,13 @@ body{
 .titulo_card{
     text-align: center;
 }
+.texto_card{
+    text-align: justify;
+    text-size-adjust: inherit;
+}
+.texto_embaixo{
+    text-align: end;
+    display:block ;
+    align-items: flex-end;
+    min-height: 130px;  
+}
