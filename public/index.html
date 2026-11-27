@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>GoodPay</title>
+    <title>Trook</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
@@ -14,7 +14,7 @@
 <body>
     <header>
         <section name="navbar-site">
-            <nav class="navbar navbar-dark fixed-top" style="background-color: rgb(122, 136, 136);">
+            <nav class="navbar navbar-dark fixed-top" style="background-color: rgba(173, 172, 172, 0.889);">
                 <div class="container">
                     <a class="navbar-brand" href="#">
                         <img src="./assets/ICON.png" alt="Logo Marca" width="45px" height="45px">
@@ -36,17 +36,17 @@
                     </div>
                     <div class="btn-group">
                         <button type="button" class="btn btn-success" style="background-color: hsl(114, 69%, 46%);">
-                            <img src="./assets/LIVRO_MOEDA.png" width="45px" height="45px" alt="">
+                            <img src="./assets/LIVRO_MOEDA.png" width="30px" height="30px" alt="">
                             <i class="text-white"></i> Seus Bookpoints
                         </button>
                         <button type="button" class="btn btn-success dropdown-toggle dropdown-toggle-split"
                             style="background-color:  rgb(68, 173, 39);" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            <span class="visually-hidden">Ecopoints</span>
+                            <span class="visually-hidden">Bookpoints</span>
                         </button>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Conta</a></li>
-                            <li><a class="dropdown-item" href="#">Histórico de Ecopoints</a></li>
+                            <li><a class="dropdown-item" href="#">Histórico de Bookpoints</a></li>
                             <li><a class="dropdown-item" href="#">Saldo e Extratos</a></li>
                             <li>
                                 <hr class="dropdown-divider">
@@ -62,7 +62,7 @@
                     <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar"
                         aria-labelledby="offcanvasNavbarLabel">
                         <div class="offcanvas-header">
-                            <img src="assets/letreiro_claro.png" alt="Menu Titulo" width="100%">
+                            <img src="assets/NOVO_LETREIRO.png" alt="Menu Titulo" width="100%">
                             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
                                 aria-label="Close"></button>
                         </div>
@@ -80,9 +80,9 @@
                                         aria-describedby="inputGroup-sizing-default" id="senhaLogin">
                                 </div>
                                 <div class="d-grid gap-2">
-                                    <button class="btn btn-success" type="button"
+                                    <button class="btn btn-outline" type="button" style="background-color: rgb(255, 206, 99)"
                                         onclick="intializeLogin()">Entrar</button>
-                                    <button class="btn btn-outline-success" type="button">Cadastrar</button>
+                                    <button class="btn" type="button" style="background-color: rgb(255, 111, 0);">Cadastrar</button>
                                 </div>
                             </div>
                         </div>
@@ -240,15 +240,12 @@
                 <div class="card" style="width: 100%;" id="infografico">
                     <div class="card mb-3" style="max-width: 100%;">
                         <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="./assets/infografico.png" class="img-fluid w-100 h-100 object-fit-cover"
-                                    alt="Mecanica de Promoções" width="100%">
+                            <div class="col-md-4" style="display: flex; align-items: end;">
+                                <img src="./assets/info_livro2.png" class="img-fluid w-80 h-70 object-fit-cover">    
                             </div>
                             <div class="col-md-8">
                                 <div class="card text-center h-100 rounded-0">
-                                    <div class="card-header">
-                                        Featured
-                                    </div>
+
                                     <div class="card-body">
                                         <h5 class="card-title">Mais liberdade: troque ou saque seus pontos!</h5>
                                         <p class="card-text">
@@ -283,34 +280,39 @@
                         <div class="card mb-3" style="max-width: 100%;">
                             <div class="row g-0">
                                 <div class="col-md-4">
-                                    <img src="./assets/campanhas.jpeg" class="img-fluid rounded-start"
+                                    <img src="./assets/sustentabilidade.png" class="img-fluid rounded-start"
                                         alt="Mecanica de Promoções" width="100%">
                                 </div>
                                 <div class="col-md-8">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Uma escolha econômica e sustentável</h5>
-                                        <p class="card-text">
-                                            Além dos benefícios individuais, a Trook também busca incentivar uma forma
-                                            mais
-                                            consciente de consumir. A compra e venda de livros usados ajudam a prolongar
-                                            a
-                                            vida útil dos exemplares, reduzem o desperdício e tornam a leitura mais
-                                            acessível para diferentes pessoas.
-                                            <br>
-                                            Ao escolher um livro usado, você não está apenas economizando: está
-                                            contribuindo
-                                            para que aquele exemplar continue cumprindo seu propósito. Cada venda
-                                            representa
-                                            uma oportunidade de fazer uma história chegar a um novo leitor.
-                                        </p>
-                                        <p class="card-text"><small class="text-body-secondary">Atualiazado em 25 de
-                                                setembro de 2026</small></p>
+                                    <div class="card text-center h-100 rounded-0">
+
+                                        <div class="card-body">
+                                            <h5 class="card-title">Uma escolha econômica e sustentável</h5>
+                                            <p class="card-text">
+                                                Além dos benefícios individuais, a Trook também busca incentivar uma
+                                                forma
+                                                mais
+                                                consciente de consumir. A compra e venda de livros usados ajudam a
+                                                prolongar
+                                                a
+                                                vida útil dos exemplares, reduzem o desperdício e tornam a leitura mais
+                                                acessível para diferentes pessoas.
+                                                <br><br>
+                                                Ao escolher um livro usado, você não está apenas economizando: está
+                                                contribuindo
+                                                para que aquele exemplar continue cumprindo seu propósito. Cada venda
+                                                representa
+                                                uma oportunidade de fazer uma história chegar a um novo leitor.
+                                            </p>
+                                        </div>
+                                        <div class="card-footer text-body-secondary">
+                                            Atualiazado em 25 de
+                                            setembro de 2026
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </div>
         </section>
     </main>
     <footer>

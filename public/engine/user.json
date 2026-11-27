@@ -5,25 +5,24 @@
         "email": "victoricoma@gmail.com",
         "photoUrl": "https://avatars.githubusercontent.com/u/31005408?v=4",
         "password": "123456",
-        "saldo": 1512,
         "pontos": 563,
         "extrato": [
             {
                 "id": 1,
-                "descricao": "Compra de produto",
-                "valor": -110,
+                "descricao": "Compra de livro",
+                "valor": -40,
                 "data": "2024-06-01"
             },
             {
                 "id": 2,
-                "descricao": "Depósito",
-                "valor": 220,
+                "descricao": "Venda de livro",
+                "valor": 30,
                 "data": "2024-06-02"
             },
             {
                 "id": 3,
-                "descricao": "Compra de produto",
-                "valor": -50,
+                "descricao": "Troca de Livro",
+                "valor": 0,
                 "data": "2024-06-03"
             }
         ]
@@ -34,24 +33,23 @@
         "email": "caioartrax@gmail.com",
         "photoUrl": "https://avatars.githubusercontent.com/u/24300358?v=4",
         "password": "884455",
-        "saldo": 1050,
         "pontos": 1052,
         "extrato": [
             {
                 "id": 1,
-                "descricao": "Compra de produto",
-                "valor": -120,
+                "descricao": "Troca de livro",
+                "valor": 0,
                 "data": "2024-06-01"
             },
             {
                 "id": 2,
-                "descricao": "Depósito",
-                "valor": 220,
+                "descricao": "Troca de Livro",
+                "valor": 0,
                 "data": "2024-06-02"
             },
             {
                 "id": 3,
-                "descricao": "Compra de produto",
+                "descricao": "Compra de livro",
                 "valor": -50,
                 "data": "2024-06-03"
             }
@@ -59,29 +57,28 @@
     },
     {
         "id": 3,
-        "name": "Marcio Silva",
-        "email": "marciosilva@gmail.com",
-        "photoUrl": "https://private-user-images.githubusercontent.com/31005408/667147592-a66d4e96-de37-41fd-9014-62421599a6e1.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTMxNDQ0MTgsIm5iZiI6MTc5MzE0NDExOCwicGF0aCI6Ii8zMTAwNTQwOC82NjcxNDc1OTItYTY2ZDRlOTYtZGUzNy00MWZkLTkwMTQtNjI0MjE1OTlhNmUxLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMDI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTAyN1QyMzM1MThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kOWY3ZWQ2YzhhMzU4NDZlNzI0NmQ4NjBmOTliMDk4YWFiYmE3YTE5YzhlYzZiMzMwZTJhODFjYzFkZjlmYzBlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0._OCvqIaC7oD1Q02gCFm9I6Znd_LCwQeQWW1Y7bhgFzc",
+        "name": "Kauan Pinheiro",
+        "email": "kauanpinheiro@gmail.com",
+        "photoUrl": "https://avatars.githubusercontent.com/u/310377576?v=4",
         "password": "654321",
-        "saldo": 5200,
-        "pontos": 2300,
+        "pontos": 2416,
         "extrato": [
             {
                 "id": 1,
-                "descricao": "Compra de produto",
-                "valor": -150,
+                "descricao": "Compra de livro",
+                "valor": -25,
                 "data": "2024-06-01"
             },
             {
                 "id": 2,
-                "descricao": "Depósito",
-                "valor": 250,
+                "descricao": "Venda de livro",
+                "valor": 60,
                 "data": "2024-06-02"
             },
             {
                 "id": 3,
-                "descricao": "Compra de produto",
-                "valor": -500,
+                "descricao": "Compra de livro",
+                "valor": -40,
                 "data": "2024-06-03"
             }
         ]
@@ -90,27 +87,26 @@
         "id": 4,
         "name": "Jasmine Franco",
         "email": "jasminifranco@gmail.com",
-        "photoUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/843373016_18012351548979159_8062212235073236813_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GNjZRDLXd6VnI-4-AE0vWfdPu_JvbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=MAdYLF26cq4Q7kNvwH-UCuS&_nc_oc=Adq5dAb5aSPDCe1k07a6goiRAPrZdFRXKnFCFZd7Un35CntnEQybyoA2Cix1pSKaA2_oabmV3-ChIVj7hr4VGOyb&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=5RT0ImrM_VkOPqUhjF3kww&_nc_ss=7b689&oh=00_AQSdujRiaY3khJ3PDTDIMwCkCI5xRRgT7v86ZXinQxLtIg&oe=6AF05802",
+        "photoUrl": "https://avatars.githubusercontent.com/u/266838975?v=4",
         "password": "998877",
-        "saldo": 1250,
-        "pontos": 1300,
+        "pontos": 1519,
         "extrato": [
             {
                 "id": 1,
-                "descricao": "Compra de produto",
-                "valor": -100,
+                "descricao": "Compra de livro",
+                "valor": -70,
                 "data": "2024-06-01"
             },
             {
                 "id": 2,
-                "descricao": "Depósito",
-                "valor": 200,
+                "descricao": "Venda de livro",
+                "valor": 40,
                 "data": "2024-06-02"
             },
             {
                 "id": 3,
-                "descricao": "Compra de produto",
-                "valor": -50,
+                "descricao": "Troca de Livro",
+                "valor": 0,
                 "data": "2024-06-03"
             }
         ]
@@ -119,27 +115,110 @@
         "id": 5,
         "name": "Angeline Cardoso",
         "email": "angelcadoso@gmail.com",
-        "photoUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/886800954_18114539414139365_8661888702770888267_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GDqC2zTlsQzfE1tAAEu_oOzhNTV4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ftfbzrIMXmEQ7kNvwGQMbhW&_nc_oc=AdryYK7M6372SwIr4fLtYAA71rFH_fWitB392XSNIHWLB4TWThRbipivt0-CyoefMWU1rS-JS3btuImFDsIuSPrp&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=uHKLj4nxwiGees7KvLB3pQ&_nc_ss=7b689&oh=00_AQT1a2IkTAJ__RzSB3g1ECgjPDUlGdFPpdmgLXwVYcRVdA&oe=6AF02D76",
+        "photoUrl": "https://avatars.githubusercontent.com/u/310366056?v=4",
         "password": "998877",
-        "saldo": 2530,
-        "pontos": 2300,
+        "pontos": 1722,
         "extrato": [
             {
                 "id": 1,
-                "descricao": "Compra de produto",
-                "valor": -150,
+                "descricao": "Troca de Livro",
+                "valor": 0,
                 "data": "2024-06-01"
             },
             {
                 "id": 2,
-                "descricao": "Depósito",
-                "valor": 280,
+                "descricao": "Venda de livro",
+                "valor": 45,
                 "data": "2024-06-02"
             },
             {
                 "id": 3,
-                "descricao": "Compra de produto",
-                "valor": -510,
+                "descricao": "Troca de Livro",
+                "valor": 0,
+                "data": "2024-06-03"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Bruno Langnor",
+        "email": "brunolangnor@gmail.com",
+        "photoUrl": "https://avatars.githubusercontent.com/u/310367365?v=4",
+        "password": "123321",
+        "pontos": 1504,
+        "extrato": [
+            {
+                "id": 1,
+                "descricao": "Venda de Livro",
+                "valor": 50,
+                "data": "2024-06-01"
+            },
+            {
+                "id": 2,
+                "descricao": "Venda de livro",
+                "valor": 30,
+                "data": "2024-06-02"
+            },
+            {
+                "id": 3,
+                "descricao": "Troca de Livro",
+                "valor": 0,
+                "data": "2024-06-03"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Caua Correia",
+        "email": "cauacorreia@gmail.com",
+        "photoUrl": "https://avatars.githubusercontent.com/u/310365936?v=4",
+        "password": "331122",
+        "pontos": 720,
+        "extrato": [
+            {
+                "id": 1,
+                "descricao": "Compra de livro",
+                "valor": -50,
+                "data": "2024-06-01"
+            },
+            {
+                "id": 2,
+                "descricao": "Troca de Livro",
+                "valor": 0,
+                "data": "2024-06-02"
+            },
+            {
+                "id": 3,
+                "descricao": "Compra de livro",
+                "valor": -43,
+                "data": "2024-06-03"
+            }
+        ]
+    },
+     {
+        "id": 8,
+        "name": "Cesar Moutinho",
+        "email": "cesarmoutinho@gmail.com",
+        "photoUrl": "https://avatars.githubusercontent.com/u/290363236?v=4",
+        "password": "11412",
+        "pontos": 3117,
+        "extrato": [
+            {
+                "id": 1,
+                "descricao": "Compra de livro",
+                "valor": -60,
+                "data": "2024-06-01"
+            },
+            {
+                "id": 2,
+                "descricao": "Troca de Livro",
+                "valor": 0,
+                "data": "2024-06-02"
+            },
+            {
+                "id": 3,
+                "descricao": "Venda de Livro",
+                "valor": 23,
                 "data": "2024-06-03"
             }
         ]
